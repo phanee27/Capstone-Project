@@ -1,0 +1,13 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "chart-reader",
+      "runtimeExecutable": ".venv/bin/python",
+      "runtimeArgs": [
+        "app.py"
+      ],
+      "port": 7860
+    }
+  ]
+}

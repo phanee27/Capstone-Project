@@ -1,0 +1,15 @@
+{
+  "models": {
+    "o1": "models/best_adamw.pth",
+    "o2": "models/best.pt",
+    "o4": "models/o4_predictor_models.joblib"
+  },
+  "device": "auto",
+  "o2": {"conf": 0.25, "iou": 0.7, "imgsz": 640},
+  "ocr": {"max_side": 1600, "mode": "subprocess", "reread_vertical_text": true},
+  "o4": {"mode": "learned"},
+  "o5": {"variant": "C2", "tol_px": 5.0, "realworld": true, "final": "realworld"},
+  "warnings": {"o1_min_confidence": 0.6, "o5_min_confidence": 0.5},
+  "output_dir": "results",
+  "accessibility": {"audio": true, "voice": null, "rate": 175}
+}

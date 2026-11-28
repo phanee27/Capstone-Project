@@ -1,0 +1,14 @@
+# Python 3.12 recommended (Apple Silicon / macOS 14+). Install with:  ./setup_mac.sh   (or pip install -r requirements.txt)
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+pillow>=10.0
+matplotlib>=3.8
+joblib>=1.3
+scikit-learn==1.6.1          # must match the version that trained o4_predictor_models.joblib
+torch>=2.4                   # O1 (uses the Apple GPU through MPS)
+torchvision>=0.19
+ultralytics>=8.3             # O2 YOLO11n
+paddlepaddle>=3.0            # O3 (CPU build; Apple Silicon wheels on PyPI)
+paddleocr>=3.0
+gradio>=6.0                  # web app (Gradio 6 API: theme/css passed to launch()); optional, the command line works without it
