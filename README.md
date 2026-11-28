@@ -86,8 +86,8 @@ v1.1 adds an **O5 real-world layer** (`chartreader/realworld.py`) **in front of*
 ## Quick start (macOS, Apple Silicon)
 
 1. **Python 3.12:** `brew install python@3.12` (if you don't have it).
-2. **Install:** in this folder, run `./setup_mac.sh`. It creates `.venv/`, installs everything and runs the checks.
-3. **Models:** copy your three trained files into `models/` (see `models/README.md`):
+2. **Install:** In this folder, run `./setup_mac.sh`. It creates `.venv/`, installs everything and runs the checks.
+3. **Models:** Download [models.zip from Google Drive](https://drive.google.com/file/d/1HviT-v9wwSt5Zc41G1i-qwrPzvX9a0ah/view?usp=sharing). Extract it and place the three trained files inside the `models/` folder:
    - `best_adamw.pth` (O1)
    - `best.pt` (O2)
    - `o4_predictor_models.joblib` (O4)
